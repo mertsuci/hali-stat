@@ -1,0 +1,8 @@
+numpy
+opencv-python
+av
+# below: only for analysing your own clips
+torch
+rfdetr==1.14.0
+trackers==2.7.1
+supervision
